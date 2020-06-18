@@ -3,28 +3,28 @@
 
 ## Corpus
 
-Bir derlemi hafızaya atmak için
+To store a corpus in memory
 
 	a = Corpus("derlem.txt");
 
-Bu derlem eğer noktalarla bölünmüş fakat cümlelere bölünmemiş ise
+If this corpus is split with dots but not in sentences
 
 	Corpus(string fileName, SentenceSplitter sentenceSplitter)
 
-Bu derlemin içinde Türkçe dışında cümleler de varsa, onları elimine etmek için
+To eliminate the non-Turkish sentences from the corpus
 
 	Corpus(string fileName, LanguageChecker languageChecker)
 
-Derlemdeki cümle sayısı
+The number of sentences in the corpus
 
 	int SentenceCount()
 
-Derlemdeki i. cümle ise
+To get ith sentence in the corpus
 
 	Sentence GetSentence(int index)
 
 ## TurkishSplitter
 
-Türkçe . kurallarına göre cümlelere ayırmak için TurkishSplitter sınıfı kullanılır.
+TurkishSplitter class is used to split the text into sentences in accordance with the . rules of Turkish.
 
 	List<Sentence> split(string line);
